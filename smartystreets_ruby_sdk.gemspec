@@ -12,9 +12,7 @@ Gem::Specification.new do |spec|
   spec.summary       = 'An official library for the SmartyStreets APIs'
   spec.homepage      = 'https://github.com/smartystreets/smartystreets-ruby-sdk'
 
-  spec.files         = `git ls-files -z`.split("\x0").reject do |f|
-    f.match(%r{^(test|spec|features)/})
-  end
+  spec.files         = `git ls-files -z lib CHANGELOG.md LICENSE.md README.md`.split("\x0")
   spec.bindir        = 'exe'
   spec.executables   = spec.files.grep(%r{^exe/}) { |f| File.basename(f) }
   spec.require_paths = ['lib']
